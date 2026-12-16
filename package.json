@@ -1,0 +1,16 @@
+{
+  "name": "emma",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Emma - a first-person horror game in three.js",
+  "type": "module",
+  "scripts": {
+    "build": "node build-house.mjs"
+  },
+  "dependencies": {
+    "three": "0.187.0"
+  },
+  "devDependencies": {
+    "esbuild": "0.28.2"
+  }
+}

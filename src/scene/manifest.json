@@ -1,0 +1,10 @@
+{
+  "scene": "porch",
+  "assets": [
+    "emma",
+    "door",
+    "fir",
+    "lamp",
+    "torch"
+  ]
+}

@@ -1,0 +1,16 @@
+# build output and dependencies never belong in the repo
+node_modules/
+build/
+*.log
+.DS_Store
+
+# source rigs and archives stay out: they are large and separately licensed
+*.fbx
+*.blend
+*.zip
+*.apk
+
+# never commit credentials
+.env
+.env.*
+*.creds
